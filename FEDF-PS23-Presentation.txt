@@ -1,0 +1,10 @@
+Placeholder: Add your 8-slide presentation here. You can replace this with an actual .pptx file.
+Suggested slides:
+1. Title & Objective
+2. Problem Statement
+3. Target Users
+4. System Architecture
+5. Database / ER Diagram
+6. Key Features (Admin/User)
+7. Demo Screenshots
+8. Next steps & References
